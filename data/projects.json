@@ -2,17 +2,19 @@
   {
     "slug": "careerorbit",
     "title": "CareerOrbit",
-    "category": "Workflow automation · Web platform",
-    "summary": "A career workflow platform exploring how job discovery, application preparation and review can connect in one workspace.",
-    "problem": "Job discovery, documents and application tracking often live across disconnected tools.",
-    "approach": "Customized and tested n8n workflows, configured Supabase tables and CV storage, integrated APIs and iterated on workflow outputs.",
-    "contribution": "Workflow customization, Supabase configuration, integration testing, troubleshooting and documentation.",
+    "category": "Personal prototype · AI workflow automation",
+    "group": "AI Automation",
+    "summary": "Personal AI workflow-automation prototype connecting job-listing APIs, AI matching and application preparation — with human approval before external actions.",
+    "problem": "Job discovery, documents and application tracking often live across disconnected tools, making review slow and error-prone.",
+    "approach": "Built multi-step n8n workflows integrating REST APIs and JSON, configured Supabase tables and document storage, refined prompts, and designed human-approval checkpoints.",
+    "contribution": "Personal project: workflow design, API integration, Supabase configuration, prompt refinement, troubleshooting and end-to-end documentation. Prototype only — no production users or impact metrics claimed.",
     "technologies": [
       "n8n",
+      "REST APIs",
+      "JSON",
       "Supabase",
-      "APIs",
-      "Git",
-      "GitHub"
+      "AI matching",
+      "Human-in-the-loop"
     ],
     "featured": true,
     "image": "/assets/careerorbit-dashboard.webp",
@@ -31,21 +33,415 @@
       }
     ],
     "categories": [
-      "Automation",
-      "Web platforms"
+      "AI automation",
+      "Workflow automation"
     ],
     "skills": [
       "n8n",
+      "REST APIs",
+      "JSON",
       "Supabase",
-      "APIs",
-      "Git",
-      "GitHub"
-    ]
+      "AI agents",
+      "Workflow automation"
+    ],
+    "scopeNote": "Development screenshots show local interfaces, configured workflows and database structures. They do not establish a production deployment or measured business impact.",
+    "workLabel": "Personal prototype · Workflow design & testing",
+    "nodes": [
+      {
+        "title": "Job-listing APIs",
+        "description": "REST API inputs bring job listings into the workflow in structured JSON form."
+      },
+      {
+        "title": "n8n AI workflow",
+        "description": "Multi-step n8n workflows support AI-based matching and application preparation."
+      },
+      {
+        "title": "Supabase",
+        "description": "Configured tables and document storage support the application workflow."
+      },
+      {
+        "title": "Human approval",
+        "description": "Approval checkpoints keep a person in control before external actions are taken."
+      }
+    ],
+    "metric": "Human-in-the-loop",
+    "outcome": "AI matching with approval before external actions",
+    "badge": "Prototype"
+  },
+  {
+    "slug": "jarvis-personal-ai-os",
+    "title": "Jarvis / Personal AI OS",
+    "category": "Personal prototype · Local LLM",
+    "group": "AI Automation",
+    "summary": "Local desktop AI assistant prototype built and tested with Ollama/Open WebUI, search/function-calling and voice experiments.",
+    "problem": "Cloud assistants are convenient, but I wanted to understand what a private, local AI assistant can reliably do — and where it fails.",
+    "approach": "Built and tested a local assistant using Ollama/Open WebUI and a local LLM, including search/function-calling and voice-prototype experiments.",
+    "contribution": "Personal project: setup, experimentation, capability and failure testing, and documentation of test results.",
+    "technologies": [
+      "Ollama",
+      "Open WebUI",
+      "Local LLM",
+      "Function calling",
+      "Testing"
+    ],
+    "featured": true,
+    "image": "/assets/projects/jarvis-personal-ai-os.svg",
+    "imageAlt": "Jarvis / Personal AI OS project cover",
+    "gallery": [],
+    "categories": [
+      "AI automation",
+      "LLM evaluation"
+    ],
+    "skills": [
+      "Ollama",
+      "Open WebUI",
+      "LLM testing",
+      "AI agents"
+    ],
+    "workLabel": "Personal prototype · Build & failure testing",
+    "scopeNote": "Prototype evidence only: no production deployment, user base or performance benchmark is claimed.",
+    "nodes": [
+      {
+        "title": "Local LLM",
+        "description": "A locally hosted model powers the assistant prototype via Ollama."
+      },
+      {
+        "title": "Open WebUI",
+        "description": "The interface layer for interacting with and testing the assistant."
+      },
+      {
+        "title": "Function calling",
+        "description": "Search and function-calling experiments test tool use beyond chat."
+      },
+      {
+        "title": "Failure documentation",
+        "description": "Capabilities, failures and test results were documented to guide iteration."
+      }
+    ],
+    "metric": "100% local",
+    "outcome": "Private LLM assistant, failure-tested",
+    "badge": "Prototype"
+  },
+  {
+    "slug": "isl-llm-evaluation",
+    "title": "ISL: AI Understands Logistics",
+    "category": "Group project · LLM evaluation",
+    "group": "AI Automation",
+    "summary": "Group project on AI in logistics; my contribution was the LLM evaluation framework presentation, including AI governance.",
+    "problem": "Logistics teams need a structured way to judge whether an LLM is fit for a use case — not just whether a demo looks impressive.",
+    "approach": "The group explored AI applications in logistics; the evaluation work defined criteria and governance considerations for assessing LLM use.",
+    "contribution": "Group project — my part: LLM evaluation framework presentation, covering evaluation criteria and AI governance concepts for logistics use cases.",
+    "technologies": [
+      "LLM evaluation",
+      "AI governance",
+      "Logistics",
+      "Presentation"
+    ],
+    "featured": false,
+    "image": "/assets/projects/isl-llm-evaluation.svg",
+    "imageAlt": "ISL: AI Understands Logistics project cover",
+    "gallery": [],
+    "categories": [
+      "LLM evaluation",
+      "Digital transformation"
+    ],
+    "skills": [
+      "LLM evaluation",
+      "AI governance",
+      "Stakeholder presentation"
+    ],
+    "workLabel": "Group project · My part: evaluation framework",
+    "scopeNote": "Group work is labelled as such; only the evaluation-framework contribution described here is mine.",
+    "nodes": [
+      {
+        "title": "Use cases",
+        "description": "Logistics scenarios frame where LLM support could help."
+      },
+      {
+        "title": "Evaluation criteria",
+        "description": "Structured criteria for judging LLM fitness for a task."
+      },
+      {
+        "title": "AI governance",
+        "description": "Governance concepts for responsible, controlled AI use."
+      },
+      {
+        "title": "Presentation",
+        "description": "Findings communicated for a non-specialist audience."
+      }
+    ],
+    "metric": "Evaluation + governance",
+    "outcome": "My contribution to a group logistics project",
+    "badge": "Group"
+  },
+  {
+    "slug": "itc-change-management",
+    "title": "Change Management at an ITC Hotel",
+    "category": "Individual coursework · Process automation",
+    "group": "IT & Change",
+    "summary": "Coursework analysis of replacing manual IT-processed employee-data requests with a self-service application, keeping sensitive fields IT-controlled.",
+    "problem": "Routine employee-data changes had to be requested from and processed by IT, creating waiting time, paperwork and workload for minor updates.",
+    "approach": "Analysed a self-service application for general information while sensitive fields remained IT-controlled, covering stakeholder communication and user adoption.",
+    "contribution": "Individual coursework: process analysis, change and adoption perspective, and balancing efficiency with data security. Presented as coursework, not as a separate employer role.",
+    "technologies": [
+      "Change management",
+      "Process automation",
+      "Digital workplace",
+      "Stakeholder communication"
+    ],
+    "featured": false,
+    "image": "/assets/projects/itc-change-management.svg",
+    "imageAlt": "Change Management at an ITC Hotel project cover",
+    "gallery": [],
+    "categories": [
+      "Digital transformation",
+      "Workflow automation"
+    ],
+    "skills": [
+      "Change management",
+      "Process automation",
+      "Stakeholder communication"
+    ],
+    "workLabel": "Individual coursework · Process & change analysis",
+    "scopeNote": "Coursework/personal-experience analysis. No separate employer, dates or measured savings are claimed.",
+    "nodes": [
+      {
+        "title": "Manual requests",
+        "description": "Employees depended on IT for minor data corrections."
+      },
+      {
+        "title": "Self-service",
+        "description": "General information can be updated directly by employees."
+      },
+      {
+        "title": "IT control",
+        "description": "Sensitive fields stay reviewed and controlled by IT."
+      },
+      {
+        "title": "Adoption",
+        "description": "Communication helps users trust and use the new process."
+      }
+    ],
+    "metric": "Self-service",
+    "outcome": "Routine IT requests redesigned, sensitive data controlled",
+    "badge": "Coursework"
+  },
+  {
+    "slug": "digital-intensity-score",
+    "title": "Digital Intensity Score",
+    "category": "Co-authored research · Data & text analysis",
+    "group": "Data & Research",
+    "summary": "Co-authored empirical study of 933 pharma/biotech firms (2005–2025; 26,124 firm-years) measuring digital-transformation language in 10-K filings.",
+    "problem": "How can digital transformation be measured consistently across hundreds of firms and two decades of annual reports?",
+    "approach": "Used Python to download SEC EDGAR 10-K filings and extract Item 7 (MD&A) text, and MATLAB for a 52-term digitalisation text indexer, diagnostics and fixed-effects regressions.",
+    "contribution": "Co-authored research (with Joseph Ray Navarrosa). I personally used Python and MATLAB at project level for data download, text extraction, indexing and regression analysis.",
+    "technologies": [
+      "Python",
+      "MATLAB",
+      "SEC EDGAR",
+      "Text analysis",
+      "Regression"
+    ],
+    "featured": true,
+    "image": "/assets/projects/digital-intensity-score.svg",
+    "imageAlt": "Digital Intensity Score project cover",
+    "gallery": [],
+    "categories": [
+      "Data research",
+      "Digital transformation"
+    ],
+    "skills": [
+      "Python",
+      "MATLAB",
+      "Text analysis",
+      "Regression analysis",
+      "Empirical research"
+    ],
+    "workLabel": "Co-authored research · Python & MATLAB analysis",
+    "scopeNote": "Co-authored work: methods and findings are shared research output, not sole authorship. Disclosure language is a text measure, not direct proof of digital capability.",
+    "nodes": [
+      {
+        "title": "SEC EDGAR (Python)",
+        "description": "Python downloads 10-K filings and extracts Item 7 MD&A text."
+      },
+      {
+        "title": "Text indexer (MATLAB)",
+        "description": "A 52-term dictionary scores digitalisation language in filings."
+      },
+      {
+        "title": "Diagnostics",
+        "description": "Data checks across 933 firms and 26,124 firm-years."
+      },
+      {
+        "title": "Regressions",
+        "description": "Fixed-effects models relate disclosure to valuation, performance and R&D."
+      }
+    ],
+    "metric": "933 firms · 26,124 firm-years",
+    "outcome": "Python + MATLAB text & regression research",
+    "badge": "Co-authored"
+  },
+  {
+    "slug": "esg-financial-performance",
+    "title": "ESG Pillars & Financial Performance",
+    "category": "Empirical research · R analysis",
+    "group": "Data & Research",
+    "summary": "Empirical analysis of how E, S and G pillar scores explain profitability (ROA) and market value across 6,854 firm-years (2006–2024).",
+    "problem": "Do environmental, social and governance scores actually relate to financial performance, or is ESG only a reporting exercise?",
+    "approach": "Used R (dplyr/tidyr, winsorisation, OLS with industry and year fixed effects) and Quarto to analyse LSEG data and present the results.",
+    "contribution": "Research presentation: I personally used R at project level for data preparation, regression analysis and reproducible presentation.",
+    "technologies": [
+      "R",
+      "dplyr / tidyr",
+      "Quarto",
+      "Regression",
+      "Data visualisation"
+    ],
+    "featured": false,
+    "image": "/assets/projects/esg-financial-performance.svg",
+    "imageAlt": "ESG Pillars & Financial Performance project cover",
+    "gallery": [],
+    "categories": [
+      "Data research"
+    ],
+    "skills": [
+      "R",
+      "Regression analysis",
+      "Data visualisation",
+      "Empirical research"
+    ],
+    "workLabel": "Research presentation · R analysis",
+    "scopeNote": "Associations from observational data, not causal proof. One consistent sample is reported: 6,854 firm-years, 2006–2024, LSEG.",
+    "nodes": [
+      {
+        "title": "LSEG data",
+        "description": "ESG pillar scores and financial variables, 2006–2024."
+      },
+      {
+        "title": "R preparation",
+        "description": "dplyr/tidyr cleaning and winsorisation of outliers."
+      },
+      {
+        "title": "OLS models",
+        "description": "Industry and year fixed effects for ROA and market value."
+      },
+      {
+        "title": "Quarto",
+        "description": "Reproducible analysis and presentation output."
+      }
+    ],
+    "metric": "6,854 firm-years",
+    "outcome": "R regression: ESG vs ROA & market value",
+    "badge": "Research"
+  },
+  {
+    "slug": "toennjes-micro-mobility",
+    "title": "Tönnjes / Team Catalyst",
+    "category": "Group company project · Micro-mobility",
+    "group": "Digital Transformation",
+    "summary": "Group company project exploring a micro-mobility tracking opportunity for Tönnjes, in an RFID/NFC vehicle-identification context.",
+    "problem": "Micro-mobility fleets need reliable identification and tracking; the question was where a vehicle-ID specialist can add value.",
+    "approach": "Collaborated on company and opportunity research and the final presentation, with company follow-up in October 2026.",
+    "contribution": "Group/company project: collaborative research and presentation. Individual sections are not separately claimed.",
+    "technologies": [
+      "RFID / NFC",
+      "Micro-mobility",
+      "Market research",
+      "Presentation"
+    ],
+    "featured": false,
+    "image": "/assets/projects/toennjes-micro-mobility.svg",
+    "imageAlt": "Tönnjes / Team Catalyst project cover",
+    "gallery": [],
+    "categories": [
+      "Digital transformation",
+      "IoT"
+    ],
+    "skills": [
+      "Market research",
+      "Stakeholder presentation",
+      "IoT"
+    ],
+    "workLabel": "Group company project · Collaborative research",
+    "scopeNote": "Group/company work is labelled as such; no individual ownership of the full concept is claimed.",
+    "nodes": [
+      {
+        "title": "Company context",
+        "description": "Tönnjes specialises in RFID/NFC vehicle identification."
+      },
+      {
+        "title": "Opportunity",
+        "description": "Micro-mobility tracking as an adjacent use case."
+      },
+      {
+        "title": "Research",
+        "description": "Collaborative company and market analysis."
+      },
+      {
+        "title": "Presentation",
+        "description": "Team findings presented, with company follow-up."
+      }
+    ],
+    "metric": "Company follow-up",
+    "outcome": "RFID/NFC micro-mobility opportunity",
+    "badge": "Group/company"
+  },
+  {
+    "slug": "lufthansa-digital-turnaround",
+    "title": "Lufthansa Digital Turnaround",
+    "category": "Individual coursework · Strategy",
+    "group": "Digital Transformation",
+    "summary": "Individual 12-slide analysis of Lufthansa Group corporate restructuring and digital turnaround.",
+    "problem": "How does a legacy airline group restructure operations while digitalising customer, operational and commercial processes?",
+    "approach": "Produced a 12-slide analysis linking restructuring, operational change, digitalisation measures and strategic priorities.",
+    "contribution": "Individual coursework: research, analysis and presentation.",
+    "technologies": [
+      "Digital strategy",
+      "Restructuring",
+      "Business analysis",
+      "Presentation"
+    ],
+    "featured": false,
+    "image": "/assets/projects/lufthansa-digital-turnaround.svg",
+    "imageAlt": "Lufthansa Digital Turnaround project cover",
+    "gallery": [],
+    "categories": [
+      "Digital transformation"
+    ],
+    "skills": [
+      "Business analysis",
+      "Digital strategy",
+      "Stakeholder presentation"
+    ],
+    "workLabel": "Individual coursework · Strategy analysis",
+    "scopeNote": "Coursework analysis based on public information; no affiliation with Lufthansa Group is claimed.",
+    "nodes": [
+      {
+        "title": "Restructuring",
+        "description": "Corporate and operational restructuring context."
+      },
+      {
+        "title": "Digital measures",
+        "description": "Digitalisation initiatives across the group."
+      },
+      {
+        "title": "Strategic priorities",
+        "description": "How change links to long-term positioning."
+      },
+      {
+        "title": "Presentation",
+        "description": "12-slide individual analysis."
+      }
+    ],
+    "metric": "12 slides",
+    "outcome": "Restructuring + digital strategy analysis",
+    "badge": "Individual"
   },
   {
     "slug": "techfarming",
     "title": "TechFarming",
     "category": "Robotics · Plant-health research · Web platform",
+    "group": "Digital Transformation",
     "summary": "A B.Tech agricultural-rover research project, co-authored in IJESAT in 2023, followed by a connected-agriculture web-platform extension.",
     "problem": "Soil-moisture checks and plant-health inspection can require repeated manual fieldwork. The academic project explored remote sensing and camera-based cotton-leaf disease classification.",
     "approach": "The 2023 paper describes a remotely controlled rover with a robotic arm, soil-moisture sensor and live camera. Its MATLAB image-analysis pipeline uses K-means segmentation, GLCM features and SVM classification. Later web-platform work added accounts, device registration and sensor-report history.",
@@ -55,9 +451,9 @@
       "Soil-moisture sensing",
       "MATLAB (research)",
       "K-means / GLCM / SVM",
-      "React / Express / MySQL (extension)"
+      "React / Express (extension)"
     ],
-    "featured": true,
+    "featured": false,
     "image": "/assets/techfarming/overview.webp",
     "gallery": [
       {
@@ -96,7 +492,7 @@
       },
       {
         "title": "Later · Web-platform extension",
-        "description": "React/Express/MySQL account and device workflows, validated reporting APIs and reading history. Physical hardware integration and classifier deployment require separate verification."
+        "description": "React/Express account and device workflows, validated reporting APIs and reading history. Physical hardware integration and classifier deployment require separate verification."
       }
     ],
     "imageAlt": "Current TechFarming website overview with sensor workspace and research navigation",
@@ -216,8 +612,12 @@
       "GLCM",
       "SVM",
       "React",
-      "Express",
-      "MySQL"
-    ]
+      "Express"
+    ],
+    "scopeNote": "The 2023 co-authored paper documents the academic rover and MATLAB study. Website screenshots document the later local application. These do not establish a deployed classifier, current rover control or a calibrated physical sensor-to-website connection.",
+    "workLabel": "Collaborative prototyping & testing",
+    "metric": "2023 paper",
+    "outcome": "Collaborative rover & plant-health research",
+    "badge": "Team research"
   }
 ]
