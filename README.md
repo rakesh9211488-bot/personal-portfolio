@@ -1,10 +1,10 @@
 # Rakesh Siripaka — Personal Portfolio
 
-A responsive, editorial-style personal portfolio. This is a **working source project**, not yet published to GitHub or deployed.
+A responsive, editorial-style personal portfolio for Rakesh Siripaka — Working Student candidate (AI automation, IT operations, digital transformation & data), Bremen, 20h/week hybrid/remote across Germany. Live at https://rakesh-siripaka-portfolio.pages.dev/ (Cloudflare Pages, from this GitHub repo).
 
 ## Features
 
-- Home, About, Projects, Expertise, Contact, and two dedicated case-study pages
+- Home, About, Projects, Expertise, Contact, and nine project case-study pages (eight Tier 1 + TechFarming)
 - Recruiter / business perspective switcher
 - Accessible quick navigation via Ctrl/⌘ + K
 - Filterable featured projects and interactive architecture explorers
@@ -51,7 +51,7 @@ Cloudflare and GitHub free-tier quotas and policies may change; check their curr
 
 - Verify all experience and education details, project claims, and public contact information.
 - Review the chosen portrait rights and all project screenshots for sensitive data before adding them.
-- A one-page public CV is bundled at `assets/Rakesh_Siripaka_Public_CV.pdf`; review it before public release.
+- The current 2-page CV is bundled at `public/assets/Rakesh_Siripaka_CV.pdf` and linked as a download; review before public release.
 - Assess German legal notice (`Impressum`) and privacy disclosure requirements before launching publicly.
 - This is not evidence of production deployment of CareerOrbit or a working live IoT system.
 
@@ -81,4 +81,4 @@ The project includes semantic HTML, skip link, keyboard focus states, reduced-mo
 The screenshots are not evidence that CareerOrbit is publicly deployed or that physical TechFarming sensors are connected.
 
 ## Public CV
-A one-page public CV was generated from the provided CV content, with the user-confirmed Accel IT dates **May 2024–May 2025**, **Currently Pursuing** for the master's degree, and no phone number, street address or availability status. Review it before publishing.
+The downloadable CV (`public/assets/Rakesh_Siripaka_CV.pdf`) is the final 2-page general CV: AI automation / IT operations / digital transformation & data headline, eight Tier 1 projects with honest personal/group/co-authored/coursework labels, Python/MATLAB/R at project level. It includes a phone number and email — confirm before publishing.
