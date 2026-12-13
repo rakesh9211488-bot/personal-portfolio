@@ -170,7 +170,7 @@ function detail(p){
       <span class="eyebrow">05 / ${p.galleryTitle||'Development evidence'}</span>
       <h2>${p.galleryTitle?'The current <em class="palette">web platform.</em>':'Inside the <em class="palette">project.</em>'}</h2>
       <p>${p.galleryIntro||'Selected development screenshots with descriptive captions.'}</p>
-      <div class="gallery-grid">${(p.gallery||[]).map(g=>`<figure><a href="${g.src}" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot: ${g.caption}"><img src="${g.src}" alt="${g.caption}" loading="lazy"></a><figcaption>${g.caption}</figcaption></figure>`).join('')}</div>
+      <div class="gallery-grid">${(p.gallery||[]).map(g=>`<figure><a href="${g.src}" target="_blank" rel="noopener noreferrer" aria-label="Open full-size screenshot: ${escapeHTML(g.alt||g.caption)}"><img src="${g.src}" alt="${escapeHTML(g.alt||g.caption)}" loading="lazy" decoding="async"></a><figcaption>${g.caption}</figcaption></figure>`).join('')}</div>
       <aside class="case-study-scope"><strong>Evidence &amp; limitations</strong><p>${scopeNote}</p></aside>
     </section>` : ''}
     ${!(p.gallery||[]).length?`<section class="section shell"><aside class="case-study-scope"><strong>Evidence &amp; limitations</strong><p>${scopeNote}</p></aside></section>`:''}
