@@ -17,19 +17,32 @@
       "Human-in-the-loop"
     ],
     "featured": true,
-    "image": "/assets/careerorbit-dashboard.webp",
+    "image": "/assets/proof/careerorbit-dashboard.webp",
     "gallery": [
       {
-        "src": "/assets/careerorbit-dashboard.webp",
-        "caption": "CareerOrbit dashboard running locally during development."
+        "src": "/assets/proof/careerorbit-dashboard.webp",
+        "caption": "CareerOrbit dashboard prototype running locally: review queue and human approval before applying. Test/local data only — no production users claimed.",
+        "alt": "CareerOrbit local dashboard prototype with review queue"
       },
       {
-        "src": "/assets/careerorbit-workflow.webp",
-        "caption": "Configured n8n job-matching workflow."
+        "src": "/assets/proof/careerorbit-job-discovery-ai-scoring.webp",
+        "caption": "n8n job-discovery and AI-scoring workflow prototype: search, normalise, deduplicate, fetch details, then score for human review.",
+        "alt": "n8n workflow for job discovery and AI scoring"
       },
       {
-        "src": "/assets/careerorbit-schema.webp",
-        "caption": "Excerpt of Supabase table structure used in the project."
+        "src": "/assets/proof/careerorbit-job-aggregator-success.webp",
+        "caption": "Earlier n8n job-aggregator test workflow after a successful scheduled execution.",
+        "alt": "n8n job aggregator workflow with successful execution message"
+      },
+      {
+        "src": "/assets/proof/careerorbit-process-flow.webp",
+        "caption": "Process design flow: register, upload CV, set preferences, collect listings, filter and AI-score matches, with discard path.",
+        "alt": "Flowchart of the CareerOrbit candidate and job-matching process"
+      },
+      {
+        "src": "/assets/proof/careerorbit-supabase-schema.webp",
+        "caption": "Excerpt of the Supabase schema design (profiles, documents, CV data, job matches). Structure only — no user records or credentials shown.",
+        "alt": "Supabase database schema excerpt for CareerOrbit"
       }
     ],
     "categories": [
@@ -66,7 +79,8 @@
     ],
     "metric": "Human-in-the-loop",
     "outcome": "AI matching with approval before external actions",
-    "badge": "Prototype"
+    "badge": "Prototype",
+    "galleryIntro": "Selected original screenshots from the local prototype: dashboard, n8n workflows, process design and database schema. Click any image to view it full size."
   },
   {
     "slug": "jarvis-personal-ai-os",
@@ -85,9 +99,35 @@
       "Testing"
     ],
     "featured": true,
-    "image": "/assets/projects/jarvis-personal-ai-os.svg",
-    "imageAlt": "Jarvis / Personal AI OS project cover",
-    "gallery": [],
+    "image": "/assets/proof/jarvis-calculator-verification.webp",
+    "imageAlt": "Jarvis verifying a Windows Calculator result during a local prototype test",
+    "gallery": [
+      {
+        "src": "/assets/proof/jarvis-calculator-verification.webp",
+        "caption": "Jarvis/Open WebUI test: Windows Calculator result verified in the app (12,000 ÷ 4 = 3,000), including a documented failure-and-recovery step. Prototype test, not a benchmark.",
+        "alt": "Jarvis verifying a Windows Calculator result of 3000"
+      },
+      {
+        "src": "/assets/proof/jarvis-desktop-assistant.webp",
+        "caption": "Jarvis desktop assistant prototype: local voice/wake-command options and Windows tray integration, with microphone and read-aloud off by default.",
+        "alt": "Jarvis desktop assistant activity and voice controls"
+      },
+      {
+        "src": "/assets/proof/jarvis-execution-receipt-contract.webp",
+        "caption": "Jarvis execution-receipt contract in the system prompt: a tool call alone is not evidence of success; only verified results may be reported as completed.",
+        "alt": "Jarvis system prompt execution receipt contract"
+      },
+      {
+        "src": "/assets/proof/jarvis-ai-workforce-workflow.webp",
+        "caption": "Personal AI Workforce n8n prototype: chief-of-staff workflow routing a task to specialist steps, with successful test executions listed.",
+        "alt": "Personal AI Workforce n8n workflow with execution list"
+      },
+      {
+        "src": "/assets/proof/jarvis-ai-workforce-executions.webp",
+        "caption": "Personal AI Workforce execution history from local tests: repeated successful runs of the multi-step workflow. Test executions only.",
+        "alt": "n8n execution history showing successful Personal AI Workforce test runs"
+      }
+    ],
     "categories": [
       "AI automation",
       "LLM evaluation"
@@ -120,7 +160,8 @@
     ],
     "metric": "100% local",
     "outcome": "Private LLM assistant, failure-tested",
-    "badge": "Prototype"
+    "badge": "Prototype",
+    "galleryIntro": "Selected original screenshots from local Jarvis tests: verified tool use, desktop/voice prototype, execution-receipt rules and the Personal AI Workforce n8n workflow. Click any image to view it full size."
   },
   {
     "slug": "isl-llm-evaluation",
@@ -243,9 +284,15 @@
       "Regression"
     ],
     "featured": true,
-    "image": "/assets/projects/digital-intensity-score.svg",
-    "imageAlt": "Digital Intensity Score project cover",
-    "gallery": [],
+    "image": "/assets/proof/digital-intensity-python-sec-download.webp",
+    "imageAlt": "Python SEC EDGAR download run summary from co-authored research",
+    "gallery": [
+      {
+        "src": "/assets/proof/digital-intensity-python-sec-download.webp",
+        "caption": "Co-authored research pipeline: Python SEC EDGAR download run finishing successfully (416 valid tickers downloaded in this run; invalid tickers skipped and logged).",
+        "alt": "Python terminal summary of SEC EDGAR ticker download"
+      }
+    ],
     "categories": [
       "Data research",
       "Digital transformation"
@@ -279,7 +326,8 @@
     ],
     "metric": "933 firms · 26,124 firm-years",
     "outcome": "Python + MATLAB text & regression research",
-    "badge": "Co-authored"
+    "badge": "Co-authored",
+    "galleryIntro": "Original run evidence from the co-authored research pipeline. Click the image to view it full size."
   },
   {
     "slug": "esg-financial-performance",
@@ -459,6 +507,11 @@
       {
         "src": "/assets/techfarming/overview.webp",
         "caption": "Current overview page: navigation into the sensor workspace and the agricultural research."
+      },
+      {
+        "src": "/assets/proof/techfarming-workspace.webp",
+        "caption": "Signed-in TechFarming workspace prototype (account email redacted): catalog, jobs and IoT-monitoring entry points. Physical sensor integration still requires hardware verification.",
+        "alt": "TechFarming workspace with catalog, jobs and IoT monitoring cards"
       },
       {
         "src": "/assets/techfarming/workspace-entry.webp",
